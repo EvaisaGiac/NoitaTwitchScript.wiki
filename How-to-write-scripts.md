@@ -17,7 +17,7 @@ Example:
 
 Examples:  
 `if $var == true: print "valid!"` - prints valid if var is true  
-`if $var: if $var2 == false: print "yes"; if $var == false: print "no";` - prints yes if var is true and var2 is false, otherwise prints no
+`if $var: if $var2 == false: print "yes"; if $var == false: print "no";` - prints yes if var is true and var2 is false, if var is false, prints "no"
 
 ***
 **loop**  
