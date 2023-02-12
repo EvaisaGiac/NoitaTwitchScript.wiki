@@ -97,3 +97,5 @@ These functions are usually straight up exposed from the Noita API so for docume
 `getgameeffectcount %entity% %effect_name%` Gets the number of given game effect stacks
 `addgameeffectentity %entity% %effect_entity_file%` Adds a game effect entity to the give entity
 `addgameeffect %entity% %effect_name% %always_load_new%` Adds a game effect to the given entity.
+`togglecomponent %entity% %component% %boolean%` Turns a component on or off
+`togglecomponentwithtag %entity% %tag% %boolean%` Turns any components with the tag on or off
