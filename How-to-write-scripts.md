@@ -93,9 +93,9 @@ These functions are usually straight up exposed from the Noita API so for docume
 `getcomponent %entity% %name% %tag%:` Returns a component of an entity  
 `getcomponentvalue %component% %name%:` Returns the value of a given component of an entity.  
 `getfirstcomponent %entity% %name% %tag%:` Returns the first component of an entity  
-`getgameeffect %entity% %effect_name%` Returns the game effect entity
-`getgameeffectcount %entity% %effect_name%` Gets the number of given game effect stacks
-`addgameeffectentity %entity% %effect_entity_file%` Adds a game effect entity to the give entity
-`addgameeffect %entity% %effect_name% %always_load_new%` Adds a game effect to the given entity.
-`togglecomponent %entity% %component% %boolean%` Turns a component on or off
-`togglecomponentwithtag %entity% %tag% %boolean%` Turns any components with the tag on or off
+`getgameeffect %entity% %effect_name%` Returns the game effect entity 
+`getgameeffectcount %entity% %effect_name%` Gets the number of given game effect stacks 
+`addgameeffectentity %entity% %effect_entity_file%` Adds a game effect entity to the give entity 
+`addgameeffect %entity% %effect_name% %always_load_new%` Adds a game effect to the given entity. 
+`togglecomponent %entity% %component% %boolean%` Turns a component on or off. 
+`togglecomponentwithtag %entity% %tag% %boolean%` Turns any components with the tag on or off. 
