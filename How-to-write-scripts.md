@@ -99,3 +99,5 @@ These functions are usually straight up exposed from the Noita API so for docume
 `addgameeffect %entity% %effect_name% %always_load_new%` Adds a game effect to the given entity.  
 `togglecomponent %entity% %component% %boolean%` Turns a component on or off.  
 `togglecomponentwithtag %entity% %tag% %boolean%` Turns any components with the tag on or off.  
+`random %min% %max%` Returns a number between min and max  
+`shoot %entity% %vel_x% %vel_y% %shooter%` launches projectile with velocity
