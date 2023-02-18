@@ -3,11 +3,11 @@
 ### **layout**
 
 The scripts are written in a single line, you can have multiple scripts which run after eachother by seperating the scripts with semicolons.  
-You can also use commas to write multiple lines in the same scope.
+You can also use || to write multiple lines in the same scope.
 
 Example:  
 `print "yes"; print "quite"` - this would print "yes" and then print "quite".  
-`if $var == true: print "yeah", print "okay"; print "nah"` - if var is true, prints "yeah" and "okay", then prints "nah"
+`if $var == true: print "yeah" || print "okay"; print "nah"` - if var is true, prints "yeah" and "okay", then prints "nah"
 ***
 ### **Statements**
 
