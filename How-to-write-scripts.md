@@ -57,8 +57,8 @@ Defined variables are globally available for the rest of the run.
 Meaning when you defined a variable you can use it again in future scripts.
 
 Examples:  
-`$var = 1; if $var == 1: print "true"` - set $var to 1, then run another script which checks if $var is 1 and prints "true"  
-`counter = 0; repeat 60: $counter = $counter + 1` - creates a counter variable which increments by 1 every 60 frames.
+`var = 1; if $var == 1: print "true"` - set $var to 1, then run another script which checks if $var is 1 and prints "true"  
+`counter = 0; repeat 60: counter = $counter + 1` - creates a counter variable which increments by 1 every 60 frames.
 ***
 ### **Functions** 
 Certain functions are exposed to the scripts, as without them you wouldn't be able to do much.  
